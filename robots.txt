@@ -1,4 +1,4 @@
-Sitemap: https://registry.platformio.org/sitemap.xml
+Sitemap: https://registry.piolabs.com/sitemap.xml
 
 User-agent: *
 Allow: /
